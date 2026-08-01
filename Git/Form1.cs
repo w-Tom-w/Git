@@ -11,5 +11,10 @@ namespace Git
         {
             checkBox1.Checked = true;
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            checkBox1.Checked = false;
+        }
     }
 }
