@@ -10,11 +10,26 @@ namespace Git
         private void button1_Click(object sender, EventArgs e)
         {
             checkBox1.Checked = true;
+            CheckCheckBox(checkBox1, label1);
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
             checkBox1.Checked = false;
+            CheckCheckBox(checkBox1, label1);
+        }
+
+        void CheckCheckBox(CheckBox checkBox, Label label)
+        {
+            label.Text = checkBox.Checked ? "True" : "False";
+        }
+
+        private void checkBox1_CheckedChanged(object sender, EventArgs e)
+        {
+            CheckCheckBox(checkBox1, label1);
         }
     }
+
+
+
 }
