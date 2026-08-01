@@ -6,5 +6,10 @@ namespace Git
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            checkBox1.Checked = true;
+        }
     }
 }
