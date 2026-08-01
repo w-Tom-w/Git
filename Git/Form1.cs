@@ -17,6 +17,7 @@ namespace Git
         {
             checkBox1.Checked = false;
             CheckCheckBox(checkBox1, label1);
+            label2.Text = "Welcome to the club";
         }
 
         void CheckCheckBox(CheckBox checkBox, Label label)
