@@ -11,7 +11,8 @@ namespace Git
         {
             checkBox1.Checked = true;
             CheckCheckBox(checkBox1, label1);
-            label3.Text = "2222";
+            label3.Text = "q";
+
         }
 
         private void Form1_Load(object sender, EventArgs e)

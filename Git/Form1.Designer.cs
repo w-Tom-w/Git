@@ -79,7 +79,11 @@
             // label3
             // 
             label3.AutoSize = true;
+<<<<<<< HEAD
             label3.Location = new Point(446, 136);
+=======
+            label3.Location = new Point(507, 187);
+>>>>>>> d46996172715b7c4868b09d4fa5606507e4fd199
             label3.Name = "label3";
             label3.Size = new Size(38, 15);
             label3.TabIndex = 4;
