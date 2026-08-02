@@ -10,7 +10,6 @@ namespace Git
         private void button1_Click(object sender, EventArgs e)
         {
             checkBox1.Checked = true;
-            checkBox2.Checked = true;
             CheckCheckBox(checkBox1, label1);
         }
 
