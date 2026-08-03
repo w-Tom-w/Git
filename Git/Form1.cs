@@ -29,6 +29,12 @@ namespace Git
         {
             CheckCheckBox(checkBox1, label1);
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            checkBox2.Checked = checkBox2.Checked ? false : true;
+            label2.Text = checkBox2.Checked ? "True" : "False";
+        }
     }
 
 

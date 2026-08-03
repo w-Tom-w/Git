@@ -28,12 +28,23 @@
         /// </summary>
         private void InitializeComponent()
         {
+            checkBox2 = new CheckBox();
             button1 = new Button();
-            checkBox1 = new CheckBox();
             label1 = new Label();
+            checkBox1 = new CheckBox();
             label2 = new Label();
-            label3 = new Label();
+            button2 = new Button();
             SuspendLayout();
+            // 
+            // checkBox2
+            // 
+            checkBox2.AutoSize = true;
+            checkBox2.Location = new Point(568, 226);
+            checkBox2.Name = "checkBox2";
+            checkBox2.Size = new Size(83, 19);
+            checkBox2.TabIndex = 5;
+            checkBox2.Text = "checkBox2";
+            checkBox2.UseVisualStyleBackColor = true;
             // 
             // button1
             // 
@@ -45,6 +56,15 @@
             button1.Text = "button1";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(394, 82);
+            label1.Name = "label1";
+            label1.Size = new Size(38, 15);
+            label1.TabIndex = 2;
+            label1.Text = "label1";
             // 
             // checkBox1
             // 
@@ -58,38 +78,33 @@
             checkBox1.UseVisualStyleBackColor = true;
             checkBox1.CheckedChanged += checkBox1_CheckedChanged;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(394, 82);
-            label1.Name = "label1";
-            label1.Size = new Size(38, 15);
-            label1.TabIndex = 2;
-            label1.Text = "label1";
-            // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(10, 5);
+            label2.Location = new Point(502, 152);
             label2.Name = "label2";
             label2.Size = new Size(38, 15);
-            label2.TabIndex = 3;
+            label2.TabIndex = 6;
             label2.Text = "label2";
             // 
-            // label3
+            // button2
             // 
-            label3.Location = new Point(0, 0);
-            label3.Name = "label3";
-            label3.Size = new Size(100, 23);
-            label3.TabIndex = 0;
+            button2.Location = new Point(516, 274);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 23);
+            button2.TabIndex = 7;
+            button2.Text = "button2";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(700, 338);
-            Controls.Add(label3);
+            Controls.Add(button2);
             Controls.Add(label2);
+            Controls.Add(checkBox2);
             Controls.Add(label1);
             Controls.Add(checkBox1);
             Controls.Add(button1);
@@ -103,10 +118,11 @@
 
         #endregion
 
+        private CheckBox checkBox2;
         private Button button1;
-        private CheckBox checkBox1;
         private Label label1;
+        private CheckBox checkBox1;
         private Label label2;
-        private Label label3;
+        private Button button2;
     }
 }
