@@ -38,7 +38,7 @@ namespace Git
 
         private void button3_Click(object sender, EventArgs e)
         {
-
+            checkBox3.Checked = checkBox3.Checked ? false : true;
         }
     }
 
