@@ -34,6 +34,7 @@ namespace Git
         {
             checkBox2.Checked = checkBox2.Checked ? false : true;
             label2.Text = checkBox2.Checked ? "True" : "False";
+            label3.Text = checkBox2.Checked ? "QWE" : "EWQ";
         }
     }
 
