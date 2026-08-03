@@ -34,6 +34,7 @@
             checkBox1 = new CheckBox();
             label2 = new Label();
             button2 = new Button();
+            button3 = new Button();
             SuspendLayout();
             // 
             // checkBox2
@@ -97,11 +98,22 @@
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
             // 
+            // button3
+            // 
+            button3.Location = new Point(359, 277);
+            button3.Name = "button3";
+            button3.Size = new Size(75, 23);
+            button3.TabIndex = 8;
+            button3.Text = "button3";
+            button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(700, 338);
+            Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(label2);
             Controls.Add(checkBox2);
@@ -124,5 +136,6 @@
         private CheckBox checkBox1;
         private Label label2;
         private Button button2;
+        private Button button3;
     }
 }
